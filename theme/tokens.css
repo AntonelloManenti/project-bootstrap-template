@@ -1,0 +1,51 @@
+/* Design System Tokens — Single Source of Truth
+ * Zero hardcoded colors, fonts, or spacings in UI components.
+ * Define values here once the visual identity is chosen (see docs/ROADMAP.md S02).
+ */
+
+:root {
+  /* === Colors === */
+  /* Brand / Accent */
+  --color-primary: ;
+  --color-primary-hover: ;
+  --color-accent: ;
+
+  /* Surfaces & Backgrounds */
+  --color-bg: ;
+  --color-surface: ;
+  --color-border: ;
+
+  /* Text */
+  --color-text: ;
+  --color-text-muted: ;
+
+  /* Semantic / Status */
+  --color-success: ;
+  --color-warning: ;
+  --color-error: ;
+  --color-info: ;
+
+  /* === Typography === */
+  --font-sans: ;
+  --font-mono: ;
+  --font-size-xs: ;
+  --font-size-sm: ;
+  --font-size-md: ;
+  --font-size-lg: ;
+  --font-size-xl: ;
+  --line-height-base: ;
+
+  /* === Radii === */
+  --radius-sm: ;
+  --radius-md: ;
+  --radius-lg: ;
+  --radius-pill: ;
+
+  /* === Spacing === */
+  --space-1: ;
+  --space-2: ;
+  --space-3: ;
+  --space-4: ;
+  --space-6: ;
+  --space-8: ;
+}

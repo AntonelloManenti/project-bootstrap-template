@@ -1,0 +1,27 @@
+# Roadmap & Session Log (`ROADMAP.md`)
+
+## Scheda Progetto
+- **Nome progetto:** _TBD_
+- **Repository:** `project-bootstrap-template`
+- **Versione corrente:** Vedi `version.json`
+- **Canale attivo:** `dev`
+- **Obiettivo principale:** _TBD_
+
+## S01 — Profilo progetto
+Selezionare il profilo iniziale del progetto:
+- [ ] **A — Prototipo:** sperimentazione rapida, UI essenziale, iterazioni brevi.
+- [ ] **B — App Locale:** applicazione desktop/locale con packaging, icone e installer.
+- [ ] **C — PA:** applicazione o workflow conformi a requisiti della Pubblica Amministrazione (accessibilità, audit, documentazione).
+- [ ] **D — Altro / Ibrido:** configurazione personalizzata _(specificare)_.
+
+## S02 — Identità visiva & Design System
+- [ ] Definire palette, tipografia, raggi e spaziature in `theme/tokens.css`.
+- [ ] Creare/importare gli asset master in `assets/brand/source/`.
+- [ ] Aggiornare il registro asset in `docs/DESIGN.md` (`Asset Registry & Propagation Map`).
+- [ ] Eseguire `scripts/sync_assets.py` per propagare icone e favicon.
+- [ ] Aggiornare `assets/board/design-board.html` con i nuovi token e asset.
+
+## Registro stato sessioni
+| Data | Branch | Sommario | Prossimo Step |
+| :--- | :--- | :--- | :--- |
+| 2026-12-30 | `main` | Bootstrap struttura fissa della repository template. | Completare `S01 — Profilo progetto`. |
