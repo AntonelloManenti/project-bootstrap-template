@@ -1,14 +1,15 @@
 # Project Rules (`AGENTS.md`)
 
 > Universal, project-agnostic operating rules for AI coding agents (Antigravity, Codex, Claude Code, Cursor, Windsurf, Copilot).
+> Multi-agent tip: keep `AGENTS.md` and `.agents/` as the single source of truth; mirror or symlink them to tool-specific paths (e.g. `CLAUDE.md`, `.cursor/rules/`, `.github/copilot-instructions.md`) instead of duplicating rules.
 
 ## 0. Primary Guard (Non-Negotiable)
-Before modifying any file, running mutating commands, or proposing architectural changes, strictly follow **`docs/CONSISTENCY_GUARD.md`** (targeted two-level cross-check, prompt critique gate, and skepticism on exceptions vs. general rule changes).
+Before architectural, multi-file, ambiguous, or rule-touching changes (and before running mutating commands outside trivial edits), strictly follow **`docs/CONSISTENCY_GUARD.md`** (targeted two-level cross-check, prompt critique gate, and skepticism on exceptions vs. general rule changes). A narrow **fast path** applies to obvious, localized fixes as defined there.
 
 ## 1. Mandatory Rule-Change & Exception Notice
-Whenever you modify any governance file (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md`, `docs/EXCEPTIONS.md`, `docs/DESIGN.md`, `docs/PRODUCT_SPEC.md`, `.agents/skills/git-release-workflow/SKILL.md`), announce it explicitly at the **top** of your reply:
+Whenever you modify any governance file (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md`, `docs/EXCEPTIONS.md`, `docs/DESIGN.md`, `docs/PRODUCT_SPEC.md` when present, `.agents/skills/git-release-workflow/SKILL.md`), announce it explicitly at the **top** of your reply:
 - **`[RULE UPDATED]`** `<file path>` — one-line summary of the general rule changed.
-- **`[EXCEPTION RECORDED]`** `<ID docs/EXCEPTIONS.md in>` — scope, bypassed rule, and confirmation that it must never be reverted automatically.
+- **`[EXCEPTION RECORDED]`** `<ID in docs/EXCEPTIONS.md>` — scope, bypassed rule, and confirmation that it must never be reverted automatically.
 
 ## 2. Token Efficiency & Focus
 - **Targeted reading:** Never scan the entire repository. Start from `PROJECT_MAP.md` (≤ 120 lines) and read only the files strictly relevant to the current task.
@@ -16,6 +17,7 @@ Whenever you modify any governance file (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md
 - **Concise output:** Report only the essential summary (modified files, what changed, any errors). Do not dump whole files or verbose logs unless explicitly asked.
 
 ## 3. Architecture, Design System & Living Asset Propagation
+When the project includes a UI or packaged brand assets:
 - Keep presentation/UI (`theme/`, `assets/`, `ui/`) cleanly separated from business logic and backend modules.
 - Zero hardcoded colors, fonts, or spacings in UI components: always use CSS tokens from `theme/tokens.css`.
 - Follow **`docs/DESIGN.md`** (`Asset Registry & Propagation Map`):
@@ -30,8 +32,8 @@ Whenever you modify any governance file (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md
 - Keep `version.json` as the single source of truth for version and channel.
 
 ## 5. Mandatory State & Snapshot Sync
-- After every completed task or architectural decision, immediately update `docs/ROADMAP.md` (checkboxes and `Session Log`) and update `PROJECT_MAP.md` (keeping it ≤ 120 lines) if files/folders changed.
-- Before every `git commit`, run `scripts/generate_snapshot.py` and stage `docs/PROJECT_SNAPSHOT.md` in the same commit.
+- Keep **two manually maintained living files** in sync: `PROJECT_MAP.md` (structure, ≤ 120 lines — update only when files/folders change) and `docs/ROADMAP.md` (checkboxes and `Session Log` — update after every completed task or architectural decision).
+- `docs/PROJECT_SNAPSHOT.md` is a **generated** file: refresh it via `scripts/generate_snapshot.py` before every `git commit`, release, or milestone (or automatically via Git hook), and stage it in the same commit. Do not rewrite it by hand after trivial edits.
 - **Mandatory NotebookLM Reminder:** **every time** you regenerate or update `docs/PROJECT_SNAPSHOT.md` (after a significant uncommitted change or during a local, beta, or stable `git commit`), append a single, clearly visible final line to your chat reply (avoiding duplicates if multiple consecutive steps happened in the same turn):
   - **NotebookLM Reminder:** `docs/PROJECT_SNAPSHOT.md è stato aggiornato — ricordati di ricaricarlo manualmente nel NotebookLM del progetto.`
 

@@ -1,6 +1,13 @@
 # Consistency & Prompt Critique Guard (`CONSISTENCY_GUARD.md`)
 
-> Non-negotiable pre-action check that strengthens Rule 0 of `AGENTS.md`. Applies to every prompt, code edit, bug report, or proposal before mutating files or running mutating commands.
+> Non-negotiable pre-action check that strengthens Rule 0 of `AGENTS.md`. Applies in full to architectural, multi-file, ambiguous, or rule-touching requests.
+
+## 0. Fast Path (Trivial, Localized Fixes)
+You may skip the full Level 1 cross-check and proceed directly **only** when the request is unambiguous and strictly limited to a trivial, single-file fix (e.g., typo, missing import, small 1–2 line bug fix) that does **not** touch:
+- Governance files (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md`, `docs/EXCEPTIONS.md`, `docs/DESIGN.md`, `.agents/skills/**`)
+- `version.json`, Git branch/release state (`dev` vs `main`), or protected assets
+
+In all other cases, run the full two-level cross-check and Prompt Critique Gate below.
 
 ## 1. Targeted Two-Level Cross-Check (Token-Efficient)
 Never scan the entire repository. Always check in two targeted levels:
@@ -11,7 +18,7 @@ Never scan the entire repository. Always check in two targeted levels:
    - `docs/EXCEPTIONS.md`
    - Active Git branch (`dev` vs `main`) and `git status`
 2. **Level 2 — On Demand (Only Files Touched by the Request):**
-   - Using `PROJECT_MAP.md`, inspect only the rule files (`docs/DESIGN.md`, `docs/PRODUCT_SPEC.md`, `docs/ROADMAP.md`) and source/build/installer files directly impacted by the user's prompt.
+   - Using `PROJECT_MAP.md`, inspect only the rule files (`docs/DESIGN.md`, `docs/PRODUCT_SPEC.md` when present, `docs/ROADMAP.md`) and source/build/installer files directly impacted by the user's prompt.
 
 ## 2. What to Verify Before Acting
 - **Rule compliance:** Does the prompt risk violating any project constraint (hardcoded colors outside `theme/tokens.css`, touching `main` while working on `dev`, modifying protected assets, skipping `scripts/generate_snapshot.py`, bypassing `git-release-workflow`)?
