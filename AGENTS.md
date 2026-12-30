@@ -32,6 +32,8 @@ Whenever you modify any governance file (`AGENTS.md`, `docs/CONSISTENCY_GUARD.md
 ## 5. Mandatory State & Snapshot Sync
 - After every completed task or architectural decision, immediately update `docs/ROADMAP.md` (checkboxes and `Session Log`) and update `PROJECT_MAP.md` (keeping it ≤ 120 lines) if files/folders changed.
 - Before every `git commit`, run `scripts/generate_snapshot.py` and stage `docs/PROJECT_SNAPSHOT.md` in the same commit.
+- **Mandatory NotebookLM Reminder:** **every time** you regenerate or update `docs/PROJECT_SNAPSHOT.md` (after a significant uncommitted change or during a local, beta, or stable `git commit`), append a single, clearly visible final line to your chat reply (avoiding duplicates if multiple consecutive steps happened in the same turn):
+  - **NotebookLM Reminder:** `docs/PROJECT_SNAPSHOT.md è stato aggiornato — ricordati di ricaricarlo manualmente nel NotebookLM del progetto.`
 
 ## 6. Status / Resume Trigger (Read-Only)
 Whenever the user asks about project status, progress, open issues, or resuming work:

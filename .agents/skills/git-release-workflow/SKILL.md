@@ -40,3 +40,4 @@ End every Git or release operation with this exact 3-line summary:
 - **Branch & Commit:** `<branch>` @ `<short-hash>` (`<commit message or uncommitted>`)
 - **Sync Status:** `<clean / dirty / ahead N / behind N>`
 - **Next Step:** `<concise suggested next action>`
+- If `docs/PROJECT_SNAPSHOT.md` was regenerated or updated in this workflow, append the **NotebookLM Reminder** line defined in `AGENTS.md` (section *Mandatory State & Snapshot Sync*).

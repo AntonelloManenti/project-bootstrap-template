@@ -3,22 +3,14 @@
 > Fonte di verità operativa compatta sullo stato corrente del repository. Aggiornata automaticamente prima di ogni commit da `scripts/generate_snapshot.py`.
 
 <!-- SNAPSHOT_GIT_START -->
-- **Ultimo aggiornamento:** `2026-12-30 16:29 UTC`
-- **Branch attivo:** `HEAD`
+- **Ultimo aggiornamento:** `2026-12-30 16:43 UTC`
+- **Branch attivo:** `main`
 - **Versione (`version.json`):** `0.1.0-alpha.1 (dev)`
 - **Stato Git (`git status --short`):**
-  - `?? .agents/`
-  - `?? .gitignore`
-  - `?? AGENTS.md`
-  - `?? CHANGELOG.md`
-  - `?? PROJECT_MAP.md`
-  - `?? assets/`
-  - `?? docs/`
-  - `?? scripts/`
-  - `?? theme/`
-  - `?? version.json`
+  - `M .agents/skills/git-release-workflow/SKILL.md`
+  - ` M AGENTS.md`
 - **Ultimi commit:**
-  - _(nessun commit presente)_
+  - `99e6176 chore: initialize reusable project bootstrap template structure`
 - **Ultimi tag:** _(nessun tag)_
 <!-- SNAPSHOT_GIT_END -->
 
