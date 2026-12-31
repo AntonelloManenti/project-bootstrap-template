@@ -22,6 +22,9 @@ project-bootstrap-template/
 ├── scripts/
 │   ├── generate_snapshot.py                   # Stdlib script to refresh docs/PROJECT_SNAPSHOT.md
 │   └── sync_assets.py                         # Cross-platform asset propagation skeleton
+├── notebooklm-sources/                        # External Gemini/NotebookLM sources (NOT part of app code)
+│   ├── 00_regola_operativa_ferrea.md          # Gemini collaboration & 4-phase prompting rule
+│   └── 01_profili_progetto.md                 # Project profiles (S01) & startup wizard for new repos
 ├── theme/
 │   └── tokens.css                             # Single source of truth for CSS design tokens
 └── assets/
