@@ -19,7 +19,8 @@ GENERATED_DIR = ROOT / "assets" / "brand" / "generated"
 MASTER_ASSETS = {
     "stable_icon": SOURCE_DIR / "app-icon-master.png",
     "beta_icon": SOURCE_DIR / "app-icon-beta-master.png",
-    "site_logo": ROOT / "assets" / "brand" / "site-logo.png",
+    "site_logo": SOURCE_DIR / "site-logo.png",
+    "readme_hero": SOURCE_DIR / "readme-hero.png",
 }
 
 

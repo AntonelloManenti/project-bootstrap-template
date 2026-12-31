@@ -12,9 +12,9 @@
 | Source Asset | Purpose | Generated Targets | Sync Script / Tool | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | `theme/tokens.css` | Global CSS design tokens (colors, fonts, radii, spacing) | UI stylesheets, `assets/board/design-board.html` | Direct import | Draft |
-| `assets/brand/source/app-icon-master.png` | Master application icon (stable channel) | `assets/brand/generated/` (`.ico`, `.icns`, favicons, installer/packaging icons) | `scripts/sync_assets.py` | Missing |
-| `assets/brand/source/app-icon-beta-master.png` | Master application icon (beta channel) | `assets/brand/generated/` (beta `.ico`, `.icns`, favicons) | `scripts/sync_assets.py` | Missing |
-| `assets/brand/site-logo.png` | Primary brand / site logo | UI header, docs, `assets/board/design-board.html` | Manual / `scripts/sync_assets.py` | Missing |
+| `assets/brand/source/app-icon-master.png` | Master application icon (stable channel) | `assets/brand/generated/` (`.ico`, `.icns`, favicons, executable spec, Setup/Installer Wizard icon & sidebar image) | `scripts/sync_assets.py` | Missing |
+| `assets/brand/source/app-icon-beta-master.png` | Master application icon (beta channel) | `assets/brand/generated/` (beta `.ico`, `.icns`, favicons, beta Setup/Installer Wizard icon & sidebar image) | `scripts/sync_assets.py` | Missing |
+| `assets/brand/source/site-logo.png` | Primary brand / site logo | UI header, docs, `assets/board/design-board.html` | Manual / `scripts/sync_assets.py` | Missing |
 | `assets/brand/source/readme-hero.png` | Single-slide README presentation banner (full width) | `README.md`, `README_ITA.md` | Manual (see `docs/README_TEMPLATE.md`) | Missing |
 
 ## Protected / Approved Assets
