@@ -26,3 +26,4 @@ Selezionare il profilo iniziale del progetto:
 | :--- | :--- | :--- | :--- |
 | 2026-12-30 | `main` | Bootstrap struttura fissa della repository template. | Completare `S01 — Profilo progetto`. |
 | 2026-12-31 | `main` | Governance refinements: fast path in `CONSISTENCY_GUARD.md`, conditional UI rules, multi-agent mirror note, living-file separation (`PROJECT_MAP.md` + `ROADMAP.md` manual; `PROJECT_SNAPSHOT.md` generated), typo fix in `AGENTS.md`. | Completare `S01 — Profilo progetto`. |
+| 2026-12-31 | `main` | Extended NotebookLM Reminder in `AGENTS.md` to cover `docs/EXCEPTIONS.md` updates and include clickable local `file:///` paths. | Propagare questa micro-modifica agli altri 3 progetti quando comodo. |
