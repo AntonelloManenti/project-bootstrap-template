@@ -29,6 +29,7 @@ When the project includes a UI or packaged brand assets:
 
 ## 4. Language & Naming Discipline
 - Write all code, comments, docstrings, technical logs, commit messages, tags, and changelog notes in **English**.
+- Keep public documentation bilingual when applicable: `README.md` (English default) and `README_ITA.md` (Italian companion), following **`docs/README_TEMPLATE.md`**.
 - Respond to the user in the language they used.
 - Keep `version.json` as the single source of truth for version and channel.
 

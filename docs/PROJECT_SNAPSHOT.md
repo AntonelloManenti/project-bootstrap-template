@@ -3,14 +3,18 @@
 > Fonte di verità operativa compatta sullo stato corrente del repository. Aggiornata automaticamente prima di ogni commit da `scripts/generate_snapshot.py`.
 
 <!-- SNAPSHOT_GIT_START -->
-- **Ultimo aggiornamento:** `2026-12-31 00:59 UTC`
+- **Ultimo aggiornamento:** `2026-12-31 01:21 UTC`
 - **Branch attivo:** `main`
 - **Versione (`version.json`):** `0.1.0-alpha.1 (dev)`
 - **Stato Git (`git status --short`):**
-  - `M PROJECT_MAP.md`
+  - `M .agents/skills/git-release-workflow/SKILL.md`
+  - ` M AGENTS.md`
+  - ` M PROJECT_MAP.md`
+  - ` M docs/DESIGN.md`
   - ` M docs/ROADMAP.md`
-  - `?? notebooklm-sources/`
+  - `?? docs/README_TEMPLATE.md`
 - **Ultimi commit:**
+  - `c784a7c chore: add external NotebookLM source templates under notebooklm-sources/`
   - `b565d71 chore: extend NotebookLM reminder to EXCEPTIONS.md with local file links`
   - `dd37321 chore: refine governance rules, add fast path, and record template main-branch exception`
   - `19061bc docs: add mandatory NotebookLM reminder rule`

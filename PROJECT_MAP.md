@@ -18,6 +18,7 @@ project-bootstrap-template/
 │   ├── DESIGN.md                              # Asset Registry, propagation map & protected assets
 │   ├── EXCEPTIONS.md                          # Explicit one-off exceptions (never auto-revert)
 │   ├── PROJECT_SNAPSHOT.md                    # Operational state snapshot (auto-synced pre-commit)
+│   ├── README_TEMPLATE.md                     # Bilingual README.md / README_ITA.md starter schema
 │   └── ROADMAP.md                             # Project card, S01/S02 wizard & session log
 ├── scripts/
 │   ├── generate_snapshot.py                   # Stdlib script to refresh docs/PROJECT_SNAPSHOT.md

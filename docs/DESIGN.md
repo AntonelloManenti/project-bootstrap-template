@@ -15,6 +15,7 @@
 | `assets/brand/source/app-icon-master.png` | Master application icon (stable channel) | `assets/brand/generated/` (`.ico`, `.icns`, favicons, installer/packaging icons) | `scripts/sync_assets.py` | Missing |
 | `assets/brand/source/app-icon-beta-master.png` | Master application icon (beta channel) | `assets/brand/generated/` (beta `.ico`, `.icns`, favicons) | `scripts/sync_assets.py` | Missing |
 | `assets/brand/site-logo.png` | Primary brand / site logo | UI header, docs, `assets/board/design-board.html` | Manual / `scripts/sync_assets.py` | Missing |
+| `assets/brand/source/readme-hero.png` | Single-slide README presentation banner (full width) | `README.md`, `README_ITA.md` | Manual (see `docs/README_TEMPLATE.md`) | Missing |
 
 ## Protected / Approved Assets
 > Assets listed here **must not** be overwritten or regenerated without explicit user confirmation.

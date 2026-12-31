@@ -17,6 +17,12 @@ Before every `git commit` (local, beta, or stable):
 1. Run `python3 scripts/generate_snapshot.py`.
 2. Stage `docs/PROJECT_SNAPSHOT.md` in the **same commit** as the other changes.
 
+## 2.1 Mandatory Bilingual README & CHANGELOG Sync (Releases)
+On every **beta pre-release (`dev`)** and every **stable release (`main`)**:
+1. Update **`CHANGELOG.md`**, **`README.md`** (English default), and **`README_ITA.md`** (Italian counterpart) so version numbers, status badges, and Stable/Beta download tables stay synchronized across both branches.
+2. Follow the exact section order and full-width vertical image rule in **`docs/README_TEMPLATE.md`** (ask the user to define any `TBD` items on first creation).
+3. Stage `CHANGELOG.md`, `README.md`, and `README_ITA.md` in the release commit alongside `version.json` and `docs/PROJECT_SNAPSHOT.md`.
+
 ## 3. Language & Versioning Discipline
 - Write all commit messages, Git tags, and changelog entries in **English**.
 - Reply to the user in the **same language the user used**.
